@@ -2,7 +2,7 @@
 
 **[Slide deck guidelines for presenters](https://github.com/boostcon/cppnow_presentations_2016/blob/master/SLIDE_DECK_GUIDELINES.md)**
 
-## Tuesday, May 11
+## Tuesday, May 10
 
 |                       | Paepcke                  |
 |-----------------------|--------------------------|
@@ -65,14 +65,14 @@
 [Pulling Visitors]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/01_wednesday/pulling_visitors.pdf
 [Thread-safe Observer Pattern: You're Doing It Wrong]: https://github.com/boostcon/cppnow_presentations_2016/tree/master/01_wednesday/thread_safe_observer_pattern_youre_doing_it_wrong
 [Metaprogramming for the Brave]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/01_wednesday/metaprogramming_for_the_brave.pdf
-[Implementation of a Multithreaded Compile-Time ECS in C++14]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/01_wednesday/implementation_of_a_multithreaded_compile_time_ecs_in_cpp14.pdf
+[Implementation of a Multithreaded Compile-Time ECS in C++14]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/01_wednesday/implementation_of_a_mutithreaded_compile_time_ecs_in_cpp14.pdf
 [Design Patterns in the 21st Century]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/01_wednesday/design_patterns_in_the_21st_century.pdf
 
 [Let's Make a Web Match-3 Game in C++14]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/02_thursday/lets_make_a_web_match3_game_in_cpp14.pdf
-[Multithreading is the Answer. What was the Question? (Part 1)]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/02_thursday/multithreading_is_the_answer_what_was_the_question_part_1.pdf
+[Multithreading is the Answer. What was the Question? (Part 1)]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/02_thursday/multithreading_was_the_answer_what_was_the_question_part_1.pdf
 [Variadic Expansion in Examples]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/02_thursday/variadic_expansion_in_examples.pdf
 [IoC++: An IoC Framework for C++]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/02_thursday/iocpp_an_ioc_framework_for_cpp.pdf
-[Multithreading is the Answer. What was the Question? (Part 2)]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/02_thursday/multithreading_is_the_answer_what_was_the_question_part_2.pdf
+[Multithreading is the Answer. What was the Question? (Part 2)]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/02_thursday/multithreading_was_the_answer_what_was_the_question_part_2.pdf
 [Preprocessor-Aware Automated Refactoring]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/02_thursday/preprocessor_aware_automated_refactoring.pdf
 [Extending C++ with Co-Array Semantics]: https://github.com/boostcon/cppnow_presentations_2016/raw/master/02_thursday/extending_cpp_with_co_array_semantics.pdf
 [Implementing Static Control Flow in C++14]: https://github.com/SuperV1234/cppnow2016
